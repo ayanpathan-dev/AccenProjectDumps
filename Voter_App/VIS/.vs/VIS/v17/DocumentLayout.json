@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Accenadmin\\Desktop\\Voter_App\\VIS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{583334D3-9018-41E2-8023-76147DAD653B}|VISApp\\VISApp.csproj|c:\\users\\accenadmin\\desktop\\voter_app\\vis\\visapp\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{583334D3-9018-41E2-8023-76147DAD653B}|VISApp\\VISApp.csproj|solutionrelative:visapp\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{583334D3-9018-41E2-8023-76147DAD653B}|VISApp\\VISApp.csproj|c:\\users\\accenadmin\\desktop\\voter_app\\vis\\visapp\\controllers\\votercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{583334D3-9018-41E2-8023-76147DAD653B}|VISApp\\VISApp.csproj|solutionrelative:visapp\\controllers\\votercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{583334D3-9018-41E2-8023-76147DAD653B}|VISApp\\VISApp.csproj|c:\\users\\accenadmin\\desktop\\voter_app\\vis\\visapp\\views\\voter\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{583334D3-9018-41E2-8023-76147DAD653B}|VISApp\\VISApp.csproj|solutionrelative:visapp\\views\\voter\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{583334D3-9018-41E2-8023-76147DAD653B}|VISApp\\VISApp.csproj|c:\\users\\accenadmin\\desktop\\voter_app\\vis\\visapp\\views\\voter\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{583334D3-9018-41E2-8023-76147DAD653B}|VISApp\\VISApp.csproj|solutionrelative:visapp\\views\\voter\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{583334D3-9018-41E2-8023-76147DAD653B}|VISApp\\VISApp.csproj|c:\\users\\accenadmin\\desktop\\voter_app\\vis\\visapp\\views\\voter\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{583334D3-9018-41E2-8023-76147DAD653B}|VISApp\\VISApp.csproj|solutionrelative:visapp\\views\\voter\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{583334D3-9018-41E2-8023-76147DAD653B}|VISApp\\VISApp.csproj|c:\\users\\accenadmin\\desktop\\voter_app\\vis\\visapp\\views\\voter\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{583334D3-9018-41E2-8023-76147DAD653B}|VISApp\\VISApp.csproj|solutionrelative:visapp\\views\\voter\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0BDF547-7B35-4182-BA12-2801C6E3A00D}|DataAccess\\DataAccess.csproj|c:\\users\\accenadmin\\desktop\\voter_app\\vis\\dataaccess\\repository\\ivisrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0BDF547-7B35-4182-BA12-2801C6E3A00D}|DataAccess\\DataAccess.csproj|solutionrelative:dataaccess\\repository\\ivisrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\Voter_App\\VIS\\VISApp\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "VISApp\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\Voter_App\\VIS\\VISApp\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "VISApp\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAACQAAAAANDMzMzMZwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-14T01:51:39.25Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\Voter_App\\VIS\\VISApp\\Views\\Voter\\Delete.cshtml",
+              "RelativeDocumentMoniker": "VISApp\\Views\\Voter\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\Voter_App\\VIS\\VISApp\\Views\\Voter\\Delete.cshtml",
+              "RelativeToolTip": "VISApp\\Views\\Voter\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-14T01:49:54.907Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\Voter_App\\VIS\\VISApp\\Views\\Voter\\Details.cshtml",
+              "RelativeDocumentMoniker": "VISApp\\Views\\Voter\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\Voter_App\\VIS\\VISApp\\Views\\Voter\\Details.cshtml",
+              "RelativeToolTip": "VISApp\\Views\\Voter\\Details.cshtml",
+              "ViewState": "AgIAAC0AAAAANDMzMzMLwDsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-14T01:39:27.581Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\Voter_App\\VIS\\VISApp\\Views\\Voter\\Index.cshtml",
+              "RelativeDocumentMoniker": "VISApp\\Views\\Voter\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\Voter_App\\VIS\\VISApp\\Views\\Voter\\Index.cshtml",
+              "RelativeToolTip": "VISApp\\Views\\Voter\\Index.cshtml",
+              "ViewState": "AgIAADIAAAAAmZmZmZkewAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-14T01:27:47.965Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\Voter_App\\VIS\\VISApp\\Views\\Voter\\Edit.cshtml",
+              "RelativeDocumentMoniker": "VISApp\\Views\\Voter\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\Voter_App\\VIS\\VISApp\\Views\\Voter\\Edit.cshtml",
+              "RelativeToolTip": "VISApp\\Views\\Voter\\Edit.cshtml",
+              "ViewState": "AgIAADIAAADAZWZmZuYswEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-14T01:25:07.221Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IVISRepo.cs",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\Voter_App\\VIS\\DataAccess\\Repository\\IVISRepo.cs",
+              "RelativeDocumentMoniker": "DataAccess\\Repository\\IVISRepo.cs",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\Voter_App\\VIS\\DataAccess\\Repository\\IVISRepo.cs",
+              "RelativeToolTip": "DataAccess\\Repository\\IVISRepo.cs",
+              "ViewState": "AgIAAAYAAAAALDMzMzPbvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-14T01:12:17.7Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "VoterController.cs",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\Voter_App\\VIS\\VISApp\\Controllers\\VoterController.cs",
+              "RelativeDocumentMoniker": "VISApp\\Controllers\\VoterController.cs",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\Voter_App\\VIS\\VISApp\\Controllers\\VoterController.cs",
+              "RelativeToolTip": "VISApp\\Controllers\\VoterController.cs",
+              "ViewState": "AgIAALUAAAAALjMzMzMfwLoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-14T01:05:58.559Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

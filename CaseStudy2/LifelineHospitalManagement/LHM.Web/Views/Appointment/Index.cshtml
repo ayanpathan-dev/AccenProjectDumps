@@ -1,0 +1,28 @@
+﻿@model IEnumerable<LHM.DataAccess.Models.Appointment>
+
+<h2>Appointments</h2>
+
+<p>
+    <a asp-action="Create" class="btn btn-primary">
+        Add Appointment
+    </a>
+</p>
+
+<table class="table table-bordered">
+
+    <tr>
+        <th>ID</th>
+        <th>Patient</th>
+        <th>Appointment Date</th>
+    </tr>
+
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@item.AppointmentId</td>
+            <td>@item.Patient.PatientName</td>
+            <td>@item.AppointmentDate</td>
+        </tr>
+    }
+
+</table>

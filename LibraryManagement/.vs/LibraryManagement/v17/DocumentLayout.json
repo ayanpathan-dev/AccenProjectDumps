@@ -1,0 +1,401 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Accenadmin\\Desktop\\SelfStudy\\LibraryManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6B5581CC-B511-4A6D-B437-C9ED8385509D}|BookManagementWeb\\BookManagementWeb.csproj|c:\\users\\accenadmin\\desktop\\selfstudy\\librarymanagement\\bookmanagementweb\\controllers\\accountcontoller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B5581CC-B511-4A6D-B437-C9ED8385509D}|BookManagementWeb\\BookManagementWeb.csproj|solutionrelative:bookmanagementweb\\controllers\\accountcontoller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B5581CC-B511-4A6D-B437-C9ED8385509D}|BookManagementWeb\\BookManagementWeb.csproj|c:\\users\\accenadmin\\desktop\\selfstudy\\librarymanagement\\bookmanagementweb\\models\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B5581CC-B511-4A6D-B437-C9ED8385509D}|BookManagementWeb\\BookManagementWeb.csproj|solutionrelative:bookmanagementweb\\models\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F7E09EA-9A90-422C-A800-6D34C209CF58}|DataAccessLayer\\DataAccessLayer.csproj|c:\\users\\accenadmin\\desktop\\selfstudy\\librarymanagement\\dataaccesslayer\\repository\\bookrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F7E09EA-9A90-422C-A800-6D34C209CF58}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\repository\\bookrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F7E09EA-9A90-422C-A800-6D34C209CF58}|DataAccessLayer\\DataAccessLayer.csproj|c:\\users\\accenadmin\\desktop\\selfstudy\\librarymanagement\\dataaccesslayer\\repository\\ibookrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F7E09EA-9A90-422C-A800-6D34C209CF58}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\repository\\ibookrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F7E09EA-9A90-422C-A800-6D34C209CF58}|DataAccessLayer\\DataAccessLayer.csproj|c:\\users\\accenadmin\\desktop\\selfstudy\\librarymanagement\\dataaccesslayer\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F7E09EA-9A90-422C-A800-6D34C209CF58}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F7E09EA-9A90-422C-A800-6D34C209CF58}|DataAccessLayer\\DataAccessLayer.csproj|c:\\users\\accenadmin\\desktop\\selfstudy\\librarymanagement\\dataaccesslayer\\models\\issuerecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F7E09EA-9A90-422C-A800-6D34C209CF58}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\models\\issuerecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B5581CC-B511-4A6D-B437-C9ED8385509D}|BookManagementWeb\\BookManagementWeb.csproj|c:\\users\\accenadmin\\desktop\\selfstudy\\librarymanagement\\bookmanagementweb\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B5581CC-B511-4A6D-B437-C9ED8385509D}|BookManagementWeb\\BookManagementWeb.csproj|solutionrelative:bookmanagementweb\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B5581CC-B511-4A6D-B437-C9ED8385509D}|BookManagementWeb\\BookManagementWeb.csproj|c:\\users\\accenadmin\\desktop\\selfstudy\\librarymanagement\\bookmanagementweb\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B5581CC-B511-4A6D-B437-C9ED8385509D}|BookManagementWeb\\BookManagementWeb.csproj|solutionrelative:bookmanagementweb\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B5581CC-B511-4A6D-B437-C9ED8385509D}|BookManagementWeb\\BookManagementWeb.csproj|c:\\users\\accenadmin\\desktop\\selfstudy\\librarymanagement\\bookmanagementweb\\models\\issuerecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B5581CC-B511-4A6D-B437-C9ED8385509D}|BookManagementWeb\\BookManagementWeb.csproj|solutionrelative:bookmanagementweb\\models\\issuerecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B5581CC-B511-4A6D-B437-C9ED8385509D}|BookManagementWeb\\BookManagementWeb.csproj|c:\\users\\accenadmin\\desktop\\selfstudy\\librarymanagement\\bookmanagementweb\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B5581CC-B511-4A6D-B437-C9ED8385509D}|BookManagementWeb\\BookManagementWeb.csproj|solutionrelative:bookmanagementweb\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B5581CC-B511-4A6D-B437-C9ED8385509D}|BookManagementWeb\\BookManagementWeb.csproj|c:\\users\\accenadmin\\desktop\\selfstudy\\librarymanagement\\bookmanagementweb\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{6B5581CC-B511-4A6D-B437-C9ED8385509D}|BookManagementWeb\\BookManagementWeb.csproj|solutionrelative:bookmanagementweb\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F7E09EA-9A90-422C-A800-6D34C209CF58}|DataAccessLayer\\DataAccessLayer.csproj|c:\\users\\accenadmin\\desktop\\selfstudy\\librarymanagement\\dataaccesslayer\\bmdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F7E09EA-9A90-422C-A800-6D34C209CF58}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\bmdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B5581CC-B511-4A6D-B437-C9ED8385509D}|BookManagementWeb\\BookManagementWeb.csproj|c:\\users\\accenadmin\\desktop\\selfstudy\\librarymanagement\\bookmanagementweb\\data\\tempdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B5581CC-B511-4A6D-B437-C9ED8385509D}|BookManagementWeb\\BookManagementWeb.csproj|solutionrelative:bookmanagementweb\\data\\tempdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B5581CC-B511-4A6D-B437-C9ED8385509D}|BookManagementWeb\\BookManagementWeb.csproj|c:\\users\\accenadmin\\desktop\\selfstudy\\librarymanagement\\bookmanagementweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B5581CC-B511-4A6D-B437-C9ED8385509D}|BookManagementWeb\\BookManagementWeb.csproj|solutionrelative:bookmanagementweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B5581CC-B511-4A6D-B437-C9ED8385509D}|BookManagementWeb\\BookManagementWeb.csproj|c:\\users\\accenadmin\\desktop\\selfstudy\\librarymanagement\\bookmanagementweb\\controllers\\issuerecordcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B5581CC-B511-4A6D-B437-C9ED8385509D}|BookManagementWeb\\BookManagementWeb.csproj|solutionrelative:bookmanagementweb\\controllers\\issuerecordcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Accenadmin\\Desktop\\CaseStudy2\\LifelineHospitalManagement\\LHM.Web\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B5581CC-B511-4A6D-B437-C9ED8385509D}|BookManagementWeb\\BookManagementWeb.csproj|c:\\users\\accenadmin\\desktop\\selfstudy\\librarymanagement\\bookmanagementweb\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6B5581CC-B511-4A6D-B437-C9ED8385509D}|BookManagementWeb\\BookManagementWeb.csproj|solutionrelative:bookmanagementweb\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Accenadmin\\Desktop\\CaseStudy2\\LifelineHospitalManagement\\LHM.Web\\Views\\Account\\Login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B5581CC-B511-4A6D-B437-C9ED8385509D}|BookManagementWeb\\BookManagementWeb.csproj|c:\\users\\accenadmin\\desktop\\selfstudy\\librarymanagement\\bookmanagementweb\\views\\book\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6B5581CC-B511-4A6D-B437-C9ED8385509D}|BookManagementWeb\\BookManagementWeb.csproj|solutionrelative:bookmanagementweb\\views\\book\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B5581CC-B511-4A6D-B437-C9ED8385509D}|BookManagementWeb\\BookManagementWeb.csproj|c:\\users\\accenadmin\\desktop\\selfstudy\\librarymanagement\\bookmanagementweb\\views\\book\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6B5581CC-B511-4A6D-B437-C9ED8385509D}|BookManagementWeb\\BookManagementWeb.csproj|solutionrelative:bookmanagementweb\\views\\book\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B5581CC-B511-4A6D-B437-C9ED8385509D}|BookManagementWeb\\BookManagementWeb.csproj|c:\\users\\accenadmin\\desktop\\selfstudy\\librarymanagement\\bookmanagementweb\\views\\book\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6B5581CC-B511-4A6D-B437-C9ED8385509D}|BookManagementWeb\\BookManagementWeb.csproj|solutionrelative:bookmanagementweb\\views\\book\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B5581CC-B511-4A6D-B437-C9ED8385509D}|BookManagementWeb\\BookManagementWeb.csproj|c:\\users\\accenadmin\\desktop\\selfstudy\\librarymanagement\\bookmanagementweb\\views\\issuerecord\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6B5581CC-B511-4A6D-B437-C9ED8385509D}|BookManagementWeb\\BookManagementWeb.csproj|solutionrelative:bookmanagementweb\\views\\issuerecord\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Accenadmin\\Desktop\\CaseStudy2\\LifelineHospitalManagement\\LHM.Web\\Controllers\\AccountController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Accenadmin\\Desktop\\CaseStudy2\\LifelineHospitalManagement\\LHM.Web\\Models\\LoginModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\SelfStudy\\LibraryManagement\\BookManagementWeb\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "BookManagementWeb\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\SelfStudy\\LibraryManagement\\BookManagementWeb\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "BookManagementWeb\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-29T03:21:13.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IssueRecord.cs",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\SelfStudy\\LibraryManagement\\BookManagementWeb\\Models\\IssueRecord.cs",
+              "RelativeDocumentMoniker": "BookManagementWeb\\Models\\IssueRecord.cs",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\SelfStudy\\LibraryManagement\\BookManagementWeb\\Models\\IssueRecord.cs",
+              "RelativeToolTip": "BookManagementWeb\\Models\\IssueRecord.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-29T03:21:00.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IBookRepo.cs",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\SelfStudy\\LibraryManagement\\DataAccessLayer\\Repository\\IBookRepo.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\Repository\\IBookRepo.cs",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\SelfStudy\\LibraryManagement\\DataAccessLayer\\Repository\\IBookRepo.cs",
+              "RelativeToolTip": "DataAccessLayer\\Repository\\IBookRepo.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-29T03:13:13.154Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IssueRecord.cs",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\SelfStudy\\LibraryManagement\\DataAccessLayer\\Models\\IssueRecord.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\Models\\IssueRecord.cs",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\SelfStudy\\LibraryManagement\\DataAccessLayer\\Models\\IssueRecord.cs",
+              "RelativeToolTip": "DataAccessLayer\\Models\\IssueRecord.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-28T15:57:36.612Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\SelfStudy\\LibraryManagement\\DataAccessLayer\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\Models\\Book.cs",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\SelfStudy\\LibraryManagement\\DataAccessLayer\\Models\\Book.cs",
+              "RelativeToolTip": "DataAccessLayer\\Models\\Book.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAowCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-28T15:57:39.834Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BookRepo.cs",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\SelfStudy\\LibraryManagement\\DataAccessLayer\\Repository\\BookRepo.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\Repository\\BookRepo.cs",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\SelfStudy\\LibraryManagement\\DataAccessLayer\\Repository\\BookRepo.cs",
+              "RelativeToolTip": "DataAccessLayer\\Repository\\BookRepo.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAYwDwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-28T15:55:30.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AccountContoller.cs",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\SelfStudy\\LibraryManagement\\BookManagementWeb\\Controllers\\AccountContoller.cs",
+              "RelativeDocumentMoniker": "BookManagementWeb\\Controllers\\AccountContoller.cs",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\SelfStudy\\LibraryManagement\\BookManagementWeb\\Controllers\\AccountContoller.cs",
+              "RelativeToolTip": "BookManagementWeb\\Controllers\\AccountContoller.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-28T06:30:47.77Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Login.cs",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\SelfStudy\\LibraryManagement\\BookManagementWeb\\Models\\Login.cs",
+              "RelativeDocumentMoniker": "BookManagementWeb\\Models\\Login.cs",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\SelfStudy\\LibraryManagement\\BookManagementWeb\\Models\\Login.cs",
+              "RelativeToolTip": "BookManagementWeb\\Models\\Login.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-28T06:29:29.105Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\SelfStudy\\LibraryManagement\\BookManagementWeb\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "BookManagementWeb\\Models\\Book.cs",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\SelfStudy\\LibraryManagement\\BookManagementWeb\\Models\\Book.cs",
+              "RelativeToolTip": "BookManagementWeb\\Models\\Book.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-29T03:13:54.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BMDbcontext.cs",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\SelfStudy\\LibraryManagement\\DataAccessLayer\\BMDbcontext.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\BMDbcontext.cs",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\SelfStudy\\LibraryManagement\\DataAccessLayer\\BMDbcontext.cs",
+              "RelativeToolTip": "DataAccessLayer\\BMDbcontext.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-29T03:13:19.436Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TempDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\SelfStudy\\LibraryManagement\\BookManagementWeb\\Data\\TempDbContext.cs",
+              "RelativeDocumentMoniker": "BookManagementWeb\\Data\\TempDbContext.cs",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\SelfStudy\\LibraryManagement\\BookManagementWeb\\Data\\TempDbContext.cs",
+              "RelativeToolTip": "BookManagementWeb\\Data\\TempDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-29T03:12:13.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BookController.cs",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\SelfStudy\\LibraryManagement\\BookManagementWeb\\Controllers\\BookController.cs",
+              "RelativeDocumentMoniker": "BookManagementWeb\\Controllers\\BookController.cs",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\SelfStudy\\LibraryManagement\\BookManagementWeb\\Controllers\\BookController.cs",
+              "RelativeToolTip": "BookManagementWeb\\Controllers\\BookController.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAIwGcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-28T15:51:13.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\SelfStudy\\LibraryManagement\\BookManagementWeb\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "BookManagementWeb\\ScaffoldingReadMe.txt",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\SelfStudy\\LibraryManagement\\BookManagementWeb\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "BookManagementWeb\\ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-07-28T06:39:41.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IssueRecordController.cs",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\SelfStudy\\LibraryManagement\\BookManagementWeb\\Controllers\\IssueRecordController.cs",
+              "RelativeDocumentMoniker": "BookManagementWeb\\Controllers\\IssueRecordController.cs",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\SelfStudy\\LibraryManagement\\BookManagementWeb\\Controllers\\IssueRecordController.cs",
+              "RelativeToolTip": "BookManagementWeb\\Controllers\\IssueRecordController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwAgAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-28T15:51:58.319Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\SelfStudy\\LibraryManagement\\BookManagementWeb\\Views\\Book\\Delete.cshtml",
+              "RelativeDocumentMoniker": "BookManagementWeb\\Views\\Book\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\SelfStudy\\LibraryManagement\\BookManagementWeb\\Views\\Book\\Delete.cshtml",
+              "RelativeToolTip": "BookManagementWeb\\Views\\Book\\Delete.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-28T06:49:31.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\SelfStudy\\LibraryManagement\\BookManagementWeb\\Views\\Book\\Details.cshtml",
+              "RelativeDocumentMoniker": "BookManagementWeb\\Views\\Book\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\SelfStudy\\LibraryManagement\\BookManagementWeb\\Views\\Book\\Details.cshtml",
+              "RelativeToolTip": "BookManagementWeb\\Views\\Book\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-28T06:47:58.858Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\SelfStudy\\LibraryManagement\\BookManagementWeb\\Views\\Book\\Index.cshtml",
+              "RelativeDocumentMoniker": "BookManagementWeb\\Views\\Book\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\SelfStudy\\LibraryManagement\\BookManagementWeb\\Views\\Book\\Index.cshtml",
+              "RelativeToolTip": "BookManagementWeb\\Views\\Book\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-28T06:47:52.109Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\SelfStudy\\LibraryManagement\\BookManagementWeb\\Program.cs",
+              "RelativeDocumentMoniker": "BookManagementWeb\\Program.cs",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\SelfStudy\\LibraryManagement\\BookManagementWeb\\Program.cs",
+              "RelativeToolTip": "BookManagementWeb\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-28T06:31:57.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\CaseStudy2\\LifelineHospitalManagement\\LHM.Web\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "..\\..\\CaseStudy2\\LifelineHospitalManagement\\LHM.Web\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\CaseStudy2\\LifelineHospitalManagement\\LHM.Web\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "..\\..\\CaseStudy2\\LifelineHospitalManagement\\LHM.Web\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-28T06:56:40.453Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\SelfStudy\\LibraryManagement\\BookManagementWeb\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "BookManagementWeb\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\SelfStudy\\LibraryManagement\\BookManagementWeb\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "BookManagementWeb\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-28T06:57:46.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\CaseStudy2\\LifelineHospitalManagement\\LHM.Web\\Program.cs",
+              "RelativeDocumentMoniker": "..\\..\\CaseStudy2\\LifelineHospitalManagement\\LHM.Web\\Program.cs",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\CaseStudy2\\LifelineHospitalManagement\\LHM.Web\\Program.cs",
+              "RelativeToolTip": "..\\..\\CaseStudy2\\LifelineHospitalManagement\\LHM.Web\\Program.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAADAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-28T06:31:46.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\SelfStudy\\LibraryManagement\\BookManagementWeb\\Views\\IssueRecord\\Create.cshtml",
+              "RelativeDocumentMoniker": "BookManagementWeb\\Views\\IssueRecord\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\SelfStudy\\LibraryManagement\\BookManagementWeb\\Views\\IssueRecord\\Create.cshtml",
+              "RelativeToolTip": "BookManagementWeb\\Views\\IssueRecord\\Create.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-28T06:35:15.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "LoginModel.cs",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\CaseStudy2\\LifelineHospitalManagement\\LHM.Web\\Models\\LoginModel.cs",
+              "RelativeDocumentMoniker": "..\\..\\CaseStudy2\\LifelineHospitalManagement\\LHM.Web\\Models\\LoginModel.cs",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\CaseStudy2\\LifelineHospitalManagement\\LHM.Web\\Models\\LoginModel.cs",
+              "RelativeToolTip": "..\\..\\CaseStudy2\\LifelineHospitalManagement\\LHM.Web\\Models\\LoginModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-28T06:28:22.435Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\CaseStudy2\\LifelineHospitalManagement\\LHM.Web\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "..\\..\\CaseStudy2\\LifelineHospitalManagement\\LHM.Web\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\CaseStudy2\\LifelineHospitalManagement\\LHM.Web\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "..\\..\\CaseStudy2\\LifelineHospitalManagement\\LHM.Web\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-28T06:28:14.404Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

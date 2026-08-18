@@ -1,0 +1,14 @@
+C:\Users\Accenadmin\Desktop\CaseStudy2\LifelineHospitalManagement\LHM.DataAccess\bin\Debug\net9.0\LHM.DataAccess.deps.json
+C:\Users\Accenadmin\Desktop\CaseStudy2\LifelineHospitalManagement\LHM.DataAccess\bin\Debug\net9.0\LHM.DataAccess.runtimeconfig.json
+C:\Users\Accenadmin\Desktop\CaseStudy2\LifelineHospitalManagement\LHM.DataAccess\bin\Debug\net9.0\LHM.DataAccess.dll
+C:\Users\Accenadmin\Desktop\CaseStudy2\LifelineHospitalManagement\LHM.DataAccess\bin\Debug\net9.0\LHM.DataAccess.pdb
+C:\Users\Accenadmin\Desktop\CaseStudy2\LifelineHospitalManagement\LHM.DataAccess\obj\Debug\net9.0\LHM.DataAccess.csproj.AssemblyReference.cache
+C:\Users\Accenadmin\Desktop\CaseStudy2\LifelineHospitalManagement\LHM.DataAccess\obj\Debug\net9.0\LHM.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Accenadmin\Desktop\CaseStudy2\LifelineHospitalManagement\LHM.DataAccess\obj\Debug\net9.0\LHM.DataAccess.AssemblyInfoInputs.cache
+C:\Users\Accenadmin\Desktop\CaseStudy2\LifelineHospitalManagement\LHM.DataAccess\obj\Debug\net9.0\LHM.DataAccess.AssemblyInfo.cs
+C:\Users\Accenadmin\Desktop\CaseStudy2\LifelineHospitalManagement\LHM.DataAccess\obj\Debug\net9.0\LHM.DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\Accenadmin\Desktop\CaseStudy2\LifelineHospitalManagement\LHM.DataAccess\obj\Debug\net9.0\LHM.DataAccess.dll
+C:\Users\Accenadmin\Desktop\CaseStudy2\LifelineHospitalManagement\LHM.DataAccess\obj\Debug\net9.0\refint\LHM.DataAccess.dll
+C:\Users\Accenadmin\Desktop\CaseStudy2\LifelineHospitalManagement\LHM.DataAccess\obj\Debug\net9.0\LHM.DataAccess.pdb
+C:\Users\Accenadmin\Desktop\CaseStudy2\LifelineHospitalManagement\LHM.DataAccess\obj\Debug\net9.0\LHM.DataAccess.genruntimeconfig.cache
+C:\Users\Accenadmin\Desktop\CaseStudy2\LifelineHospitalManagement\LHM.DataAccess\obj\Debug\net9.0\ref\LHM.DataAccess.dll

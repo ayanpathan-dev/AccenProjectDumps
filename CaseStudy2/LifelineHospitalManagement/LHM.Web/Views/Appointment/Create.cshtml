@@ -1,0 +1,28 @@
+﻿@model LHM.DataAccess.Models.Appointment
+
+<h2>Add Appointment</h2>
+
+<form asp-action="Create">
+
+    <div class="mb-3">
+        <label>Patient</label>
+
+        <select asp-for="PatientId"
+                asp-items="ViewBag.Patients"
+                class="form-control">
+        </select>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="AppointmentDate"></label>
+
+        <input asp-for="AppointmentDate"
+               type="datetime-local"
+               class="form-control" />
+    </div>
+
+    <button class="btn btn-success">
+        Save
+    </button>
+
+</form>

@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36401.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LHM.DataAccess", "LHM.DataAccess\LHM.DataAccess.csproj", "{11C846A2-C854-46A7-BCAD-A02E9DA9F84F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LHM.Web", "LHM.Web\LHM.Web.csproj", "{EA138440-71E3-4D36-B33F-7EB15B67E56C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LHM.Service", "LHM.Service\LHM.Service.csproj", "{A7AD74E1-331C-4C48-8D0F-FE3AEC9B42DB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{11C846A2-C854-46A7-BCAD-A02E9DA9F84F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{11C846A2-C854-46A7-BCAD-A02E9DA9F84F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{11C846A2-C854-46A7-BCAD-A02E9DA9F84F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{11C846A2-C854-46A7-BCAD-A02E9DA9F84F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EA138440-71E3-4D36-B33F-7EB15B67E56C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EA138440-71E3-4D36-B33F-7EB15B67E56C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EA138440-71E3-4D36-B33F-7EB15B67E56C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EA138440-71E3-4D36-B33F-7EB15B67E56C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A7AD74E1-331C-4C48-8D0F-FE3AEC9B42DB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A7AD74E1-331C-4C48-8D0F-FE3AEC9B42DB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A7AD74E1-331C-4C48-8D0F-FE3AEC9B42DB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A7AD74E1-331C-4C48-8D0F-FE3AEC9B42DB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {869F25AC-7D98-4E2D-8984-5C3094B94CF5}
+	EndGlobalSection
+EndGlobal
