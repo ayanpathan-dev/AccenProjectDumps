@@ -1,0 +1,335 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Accenadmin\\Desktop\\CarRentalApp\\SwiftRideRentals\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3573974A-EABA-482F-8328-D93E9BC131AD}|MVC\\MVC.csproj|c:\\users\\accenadmin\\desktop\\carrentalapp\\swiftriderentals\\mvc\\controllers\\bookingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3573974A-EABA-482F-8328-D93E9BC131AD}|MVC\\MVC.csproj|solutionrelative:mvc\\controllers\\bookingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3573974A-EABA-482F-8328-D93E9BC131AD}|MVC\\MVC.csproj|c:\\users\\accenadmin\\desktop\\carrentalapp\\swiftriderentals\\mvc\\views\\booking\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3573974A-EABA-482F-8328-D93E9BC131AD}|MVC\\MVC.csproj|solutionrelative:mvc\\views\\booking\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65479D47-EE4D-47F4-9B87-3805AB6CFF08}|DataAccess\\DataAccess.csproj|c:\\users\\accenadmin\\desktop\\carrentalapp\\swiftriderentals\\dataaccess\\repository\\rentalrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65479D47-EE4D-47F4-9B87-3805AB6CFF08}|DataAccess\\DataAccess.csproj|solutionrelative:dataaccess\\repository\\rentalrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3573974A-EABA-482F-8328-D93E9BC131AD}|MVC\\MVC.csproj|c:\\users\\accenadmin\\desktop\\carrentalapp\\swiftriderentals\\mvc\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3573974A-EABA-482F-8328-D93E9BC131AD}|MVC\\MVC.csproj|solutionrelative:mvc\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3573974A-EABA-482F-8328-D93E9BC131AD}|MVC\\MVC.csproj|c:\\users\\accenadmin\\desktop\\carrentalapp\\swiftriderentals\\mvc\\controllers\\vehiclecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3573974A-EABA-482F-8328-D93E9BC131AD}|MVC\\MVC.csproj|solutionrelative:mvc\\controllers\\vehiclecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3573974A-EABA-482F-8328-D93E9BC131AD}|MVC\\MVC.csproj|c:\\users\\accenadmin\\desktop\\carrentalapp\\swiftriderentals\\mvc\\views\\booking\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3573974A-EABA-482F-8328-D93E9BC131AD}|MVC\\MVC.csproj|solutionrelative:mvc\\views\\booking\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3573974A-EABA-482F-8328-D93E9BC131AD}|MVC\\MVC.csproj|c:\\users\\accenadmin\\desktop\\carrentalapp\\swiftriderentals\\mvc\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3573974A-EABA-482F-8328-D93E9BC131AD}|MVC\\MVC.csproj|solutionrelative:mvc\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65479D47-EE4D-47F4-9B87-3805AB6CFF08}|DataAccess\\DataAccess.csproj|c:\\users\\accenadmin\\desktop\\carrentalapp\\swiftriderentals\\dataaccess\\models\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65479D47-EE4D-47F4-9B87-3805AB6CFF08}|DataAccess\\DataAccess.csproj|solutionrelative:dataaccess\\models\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65479D47-EE4D-47F4-9B87-3805AB6CFF08}|DataAccess\\DataAccess.csproj|c:\\users\\accenadmin\\desktop\\carrentalapp\\swiftriderentals\\dataaccess\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65479D47-EE4D-47F4-9B87-3805AB6CFF08}|DataAccess\\DataAccess.csproj|solutionrelative:dataaccess\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3573974A-EABA-482F-8328-D93E9BC131AD}|MVC\\MVC.csproj|c:\\users\\accenadmin\\desktop\\carrentalapp\\swiftriderentals\\mvc\\views\\booking\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3573974A-EABA-482F-8328-D93E9BC131AD}|MVC\\MVC.csproj|solutionrelative:mvc\\views\\booking\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3573974A-EABA-482F-8328-D93E9BC131AD}|MVC\\MVC.csproj|c:\\users\\accenadmin\\desktop\\carrentalapp\\swiftriderentals\\mvc\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3573974A-EABA-482F-8328-D93E9BC131AD}|MVC\\MVC.csproj|solutionrelative:mvc\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3573974A-EABA-482F-8328-D93E9BC131AD}|MVC\\MVC.csproj|c:\\users\\accenadmin\\desktop\\carrentalapp\\swiftriderentals\\mvc\\views\\vehicle\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3573974A-EABA-482F-8328-D93E9BC131AD}|MVC\\MVC.csproj|solutionrelative:mvc\\views\\vehicle\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3573974A-EABA-482F-8328-D93E9BC131AD}|MVC\\MVC.csproj|c:\\users\\accenadmin\\desktop\\carrentalapp\\swiftriderentals\\mvc\\models\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3573974A-EABA-482F-8328-D93E9BC131AD}|MVC\\MVC.csproj|solutionrelative:mvc\\models\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65479D47-EE4D-47F4-9B87-3805AB6CFF08}|DataAccess\\DataAccess.csproj|c:\\users\\accenadmin\\desktop\\carrentalapp\\swiftriderentals\\dataaccess\\repository\\irentalrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65479D47-EE4D-47F4-9B87-3805AB6CFF08}|DataAccess\\DataAccess.csproj|solutionrelative:dataaccess\\repository\\irentalrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3573974A-EABA-482F-8328-D93E9BC131AD}|MVC\\MVC.csproj|c:\\users\\accenadmin\\desktop\\carrentalapp\\swiftriderentals\\mvc\\views\\vehicle\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3573974A-EABA-482F-8328-D93E9BC131AD}|MVC\\MVC.csproj|solutionrelative:mvc\\views\\vehicle\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3573974A-EABA-482F-8328-D93E9BC131AD}|MVC\\MVC.csproj|c:\\users\\accenadmin\\desktop\\carrentalapp\\swiftriderentals\\mvc\\views\\vehicle\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3573974A-EABA-482F-8328-D93E9BC131AD}|MVC\\MVC.csproj|solutionrelative:mvc\\views\\vehicle\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3573974A-EABA-482F-8328-D93E9BC131AD}|MVC\\MVC.csproj|c:\\users\\accenadmin\\desktop\\carrentalapp\\swiftriderentals\\mvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3573974A-EABA-482F-8328-D93E9BC131AD}|MVC\\MVC.csproj|solutionrelative:mvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Accenadmin\\Desktop\\Voter_App\\VIS\\VISApp\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3573974A-EABA-482F-8328-D93E9BC131AD}|MVC\\MVC.csproj|c:\\users\\accenadmin\\desktop\\carrentalapp\\swiftriderentals\\mvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3573974A-EABA-482F-8328-D93E9BC131AD}|MVC\\MVC.csproj|solutionrelative:mvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\CarRentalApp\\SwiftRideRentals\\MVC\\Views\\Booking\\Details.cshtml",
+              "RelativeDocumentMoniker": "MVC\\Views\\Booking\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\CarRentalApp\\SwiftRideRentals\\MVC\\Views\\Booking\\Details.cshtml",
+              "RelativeToolTip": "MVC\\Views\\Booking\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-19T16:03:57.09Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\CarRentalApp\\SwiftRideRentals\\MVC\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "MVC\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\CarRentalApp\\SwiftRideRentals\\MVC\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "MVC\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T15:44:24.825Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\CarRentalApp\\SwiftRideRentals\\MVC\\Views\\Booking\\Create.cshtml",
+              "RelativeDocumentMoniker": "MVC\\Views\\Booking\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\CarRentalApp\\SwiftRideRentals\\MVC\\Views\\Booking\\Create.cshtml",
+              "RelativeToolTip": "MVC\\Views\\Booking\\Create.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-19T15:33:06.604Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Booking.cs",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\CarRentalApp\\SwiftRideRentals\\MVC\\Models\\Booking.cs",
+              "RelativeDocumentMoniker": "MVC\\Models\\Booking.cs",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\CarRentalApp\\SwiftRideRentals\\MVC\\Models\\Booking.cs",
+              "RelativeToolTip": "MVC\\Models\\Booking.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T15:17:13.446Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Vehicle.cs",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\CarRentalApp\\SwiftRideRentals\\DataAccess\\Models\\Vehicle.cs",
+              "RelativeDocumentMoniker": "DataAccess\\Models\\Vehicle.cs",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\CarRentalApp\\SwiftRideRentals\\DataAccess\\Models\\Vehicle.cs",
+              "RelativeToolTip": "DataAccess\\Models\\Vehicle.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T15:09:54.612Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BookingController.cs",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\CarRentalApp\\SwiftRideRentals\\MVC\\Controllers\\BookingController.cs",
+              "RelativeDocumentMoniker": "MVC\\Controllers\\BookingController.cs",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\CarRentalApp\\SwiftRideRentals\\MVC\\Controllers\\BookingController.cs",
+              "RelativeToolTip": "MVC\\Controllers\\BookingController.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAswFsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T14:56:41.761Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "VehicleController.cs",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\CarRentalApp\\SwiftRideRentals\\MVC\\Controllers\\VehicleController.cs",
+              "RelativeDocumentMoniker": "MVC\\Controllers\\VehicleController.cs",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\CarRentalApp\\SwiftRideRentals\\MVC\\Controllers\\VehicleController.cs",
+              "RelativeToolTip": "MVC\\Controllers\\VehicleController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAcwC8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T06:58:32.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RentalRepo.cs",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\CarRentalApp\\SwiftRideRentals\\DataAccess\\Repository\\RentalRepo.cs",
+              "RelativeDocumentMoniker": "DataAccess\\Repository\\RentalRepo.cs",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\CarRentalApp\\SwiftRideRentals\\DataAccess\\Repository\\RentalRepo.cs",
+              "RelativeToolTip": "DataAccess\\Repository\\RentalRepo.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAUwCoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T10:51:05.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Booking.cs",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\CarRentalApp\\SwiftRideRentals\\DataAccess\\Models\\Booking.cs",
+              "RelativeDocumentMoniker": "DataAccess\\Models\\Booking.cs",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\CarRentalApp\\SwiftRideRentals\\DataAccess\\Models\\Booking.cs",
+              "RelativeToolTip": "DataAccess\\Models\\Booking.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T15:09:56.206Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\CarRentalApp\\SwiftRideRentals\\MVC\\Views\\Booking\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVC\\Views\\Booking\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\CarRentalApp\\SwiftRideRentals\\MVC\\Views\\Booking\\Index.cshtml",
+              "RelativeToolTip": "MVC\\Views\\Booking\\Index.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAAAAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-19T15:16:43.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\CarRentalApp\\SwiftRideRentals\\MVC\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "MVC\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\CarRentalApp\\SwiftRideRentals\\MVC\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "MVC\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T11:18:50.524Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\CarRentalApp\\SwiftRideRentals\\MVC\\Views\\Vehicle\\Edit.cshtml",
+              "RelativeDocumentMoniker": "MVC\\Views\\Vehicle\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\CarRentalApp\\SwiftRideRentals\\MVC\\Views\\Vehicle\\Edit.cshtml",
+              "RelativeToolTip": "MVC\\Views\\Vehicle\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-19T11:25:30.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\CarRentalApp\\SwiftRideRentals\\MVC\\Views\\Vehicle\\Delete.cshtml",
+              "RelativeDocumentMoniker": "MVC\\Views\\Vehicle\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\CarRentalApp\\SwiftRideRentals\\MVC\\Views\\Vehicle\\Delete.cshtml",
+              "RelativeToolTip": "MVC\\Views\\Vehicle\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-19T10:54:04.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\CarRentalApp\\SwiftRideRentals\\MVC\\Views\\Vehicle\\Details.cshtml",
+              "RelativeDocumentMoniker": "MVC\\Views\\Vehicle\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\CarRentalApp\\SwiftRideRentals\\MVC\\Views\\Vehicle\\Details.cshtml",
+              "RelativeToolTip": "MVC\\Views\\Vehicle\\Details.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-19T11:01:46.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Vehicle.cs",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\CarRentalApp\\SwiftRideRentals\\MVC\\Models\\Vehicle.cs",
+              "RelativeDocumentMoniker": "MVC\\Models\\Vehicle.cs",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\CarRentalApp\\SwiftRideRentals\\MVC\\Models\\Vehicle.cs",
+              "RelativeToolTip": "MVC\\Models\\Vehicle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T11:18:55.197Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IRentalRepo.cs",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\CarRentalApp\\SwiftRideRentals\\DataAccess\\Repository\\IRentalRepo.cs",
+              "RelativeDocumentMoniker": "DataAccess\\Repository\\IRentalRepo.cs",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\CarRentalApp\\SwiftRideRentals\\DataAccess\\Repository\\IRentalRepo.cs",
+              "RelativeToolTip": "DataAccess\\Repository\\IRentalRepo.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T10:50:40.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\CarRentalApp\\SwiftRideRentals\\MVC\\Program.cs",
+              "RelativeDocumentMoniker": "MVC\\Program.cs",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\CarRentalApp\\SwiftRideRentals\\MVC\\Program.cs",
+              "RelativeToolTip": "MVC\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T09:19:36.335Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\Voter_App\\VIS\\VISApp\\Program.cs",
+              "RelativeDocumentMoniker": "..\\..\\Voter_App\\VIS\\VISApp\\Program.cs",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\Voter_App\\VIS\\VISApp\\Program.cs",
+              "RelativeToolTip": "..\\..\\Voter_App\\VIS\\VISApp\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABsAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T09:19:53.697Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\CarRentalApp\\SwiftRideRentals\\MVC\\appsettings.json",
+              "RelativeDocumentMoniker": "MVC\\appsettings.json",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\CarRentalApp\\SwiftRideRentals\\MVC\\appsettings.json",
+              "RelativeToolTip": "MVC\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-08-19T09:19:31.915Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
