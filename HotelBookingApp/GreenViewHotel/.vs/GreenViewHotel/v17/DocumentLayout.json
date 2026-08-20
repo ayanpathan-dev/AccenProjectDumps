@@ -1,0 +1,410 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Accenadmin\\Desktop\\HotelBookingApp\\GreenViewHotel\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CDE4D6A8-C8D9-4312-9CD0-FBC90C7938E2}|MVC\\MVC.csproj|c:\\users\\accenadmin\\desktop\\hotelbookingapp\\greenviewhotel\\mvc\\controllers\\reservationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDE4D6A8-C8D9-4312-9CD0-FBC90C7938E2}|MVC\\MVC.csproj|solutionrelative:mvc\\controllers\\reservationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A38EC94A-7339-46B5-993F-B8E00A32D9ED}|DataAccess\\DataAccess.csproj|c:\\users\\accenadmin\\desktop\\hotelbookingapp\\greenviewhotel\\dataaccess\\repository\\hotelrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A38EC94A-7339-46B5-993F-B8E00A32D9ED}|DataAccess\\DataAccess.csproj|solutionrelative:dataaccess\\repository\\hotelrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A38EC94A-7339-46B5-993F-B8E00A32D9ED}|DataAccess\\DataAccess.csproj|c:\\users\\accenadmin\\desktop\\hotelbookingapp\\greenviewhotel\\dataaccess\\repository\\ihotelrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A38EC94A-7339-46B5-993F-B8E00A32D9ED}|DataAccess\\DataAccess.csproj|solutionrelative:dataaccess\\repository\\ihotelrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDE4D6A8-C8D9-4312-9CD0-FBC90C7938E2}|MVC\\MVC.csproj|c:\\users\\accenadmin\\desktop\\hotelbookingapp\\greenviewhotel\\mvc\\views\\reservation\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CDE4D6A8-C8D9-4312-9CD0-FBC90C7938E2}|MVC\\MVC.csproj|solutionrelative:mvc\\views\\reservation\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDE4D6A8-C8D9-4312-9CD0-FBC90C7938E2}|MVC\\MVC.csproj|c:\\users\\accenadmin\\desktop\\hotelbookingapp\\greenviewhotel\\mvc\\views\\room\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CDE4D6A8-C8D9-4312-9CD0-FBC90C7938E2}|MVC\\MVC.csproj|solutionrelative:mvc\\views\\room\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDE4D6A8-C8D9-4312-9CD0-FBC90C7938E2}|MVC\\MVC.csproj|c:\\users\\accenadmin\\desktop\\hotelbookingapp\\greenviewhotel\\mvc\\models\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDE4D6A8-C8D9-4312-9CD0-FBC90C7938E2}|MVC\\MVC.csproj|solutionrelative:mvc\\models\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDE4D6A8-C8D9-4312-9CD0-FBC90C7938E2}|MVC\\MVC.csproj|c:\\users\\accenadmin\\desktop\\hotelbookingapp\\greenviewhotel\\mvc\\models\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDE4D6A8-C8D9-4312-9CD0-FBC90C7938E2}|MVC\\MVC.csproj|solutionrelative:mvc\\models\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDE4D6A8-C8D9-4312-9CD0-FBC90C7938E2}|MVC\\MVC.csproj|c:\\users\\accenadmin\\desktop\\hotelbookingapp\\greenviewhotel\\mvc\\controllers\\roomcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDE4D6A8-C8D9-4312-9CD0-FBC90C7938E2}|MVC\\MVC.csproj|solutionrelative:mvc\\controllers\\roomcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDE4D6A8-C8D9-4312-9CD0-FBC90C7938E2}|MVC\\MVC.csproj|c:\\users\\accenadmin\\desktop\\hotelbookingapp\\greenviewhotel\\mvc\\views\\reservation\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CDE4D6A8-C8D9-4312-9CD0-FBC90C7938E2}|MVC\\MVC.csproj|solutionrelative:mvc\\views\\reservation\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDE4D6A8-C8D9-4312-9CD0-FBC90C7938E2}|MVC\\MVC.csproj|c:\\users\\accenadmin\\desktop\\hotelbookingapp\\greenviewhotel\\mvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CDE4D6A8-C8D9-4312-9CD0-FBC90C7938E2}|MVC\\MVC.csproj|solutionrelative:mvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDE4D6A8-C8D9-4312-9CD0-FBC90C7938E2}|MVC\\MVC.csproj|c:\\users\\accenadmin\\desktop\\hotelbookingapp\\greenviewhotel\\mvc\\views\\room\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CDE4D6A8-C8D9-4312-9CD0-FBC90C7938E2}|MVC\\MVC.csproj|solutionrelative:mvc\\views\\room\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDE4D6A8-C8D9-4312-9CD0-FBC90C7938E2}|MVC\\MVC.csproj|c:\\users\\accenadmin\\desktop\\hotelbookingapp\\greenviewhotel\\mvc\\views\\room\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CDE4D6A8-C8D9-4312-9CD0-FBC90C7938E2}|MVC\\MVC.csproj|solutionrelative:mvc\\views\\room\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A38EC94A-7339-46B5-993F-B8E00A32D9ED}|DataAccess\\DataAccess.csproj|c:\\users\\accenadmin\\desktop\\hotelbookingapp\\greenviewhotel\\dataaccess\\model\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A38EC94A-7339-46B5-993F-B8E00A32D9ED}|DataAccess\\DataAccess.csproj|solutionrelative:dataaccess\\model\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDE4D6A8-C8D9-4312-9CD0-FBC90C7938E2}|MVC\\MVC.csproj|c:\\users\\accenadmin\\desktop\\hotelbookingapp\\greenviewhotel\\mvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDE4D6A8-C8D9-4312-9CD0-FBC90C7938E2}|MVC\\MVC.csproj|solutionrelative:mvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDE4D6A8-C8D9-4312-9CD0-FBC90C7938E2}|MVC\\MVC.csproj|c:\\users\\accenadmin\\desktop\\hotelbookingapp\\greenviewhotel\\mvc\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CDE4D6A8-C8D9-4312-9CD0-FBC90C7938E2}|MVC\\MVC.csproj|solutionrelative:mvc\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDE4D6A8-C8D9-4312-9CD0-FBC90C7938E2}|MVC\\MVC.csproj|c:\\users\\accenadmin\\desktop\\hotelbookingapp\\greenviewhotel\\mvc\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDE4D6A8-C8D9-4312-9CD0-FBC90C7938E2}|MVC\\MVC.csproj|solutionrelative:mvc\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A38EC94A-7339-46B5-993F-B8E00A32D9ED}|DataAccess\\DataAccess.csproj|c:\\users\\accenadmin\\desktop\\hotelbookingapp\\greenviewhotel\\dataaccess\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A38EC94A-7339-46B5-993F-B8E00A32D9ED}|DataAccess\\DataAccess.csproj|solutionrelative:dataaccess\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDE4D6A8-C8D9-4312-9CD0-FBC90C7938E2}|MVC\\MVC.csproj|c:\\users\\accenadmin\\desktop\\hotelbookingapp\\greenviewhotel\\mvc\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDE4D6A8-C8D9-4312-9CD0-FBC90C7938E2}|MVC\\MVC.csproj|solutionrelative:mvc\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A38EC94A-7339-46B5-993F-B8E00A32D9ED}|DataAccess\\DataAccess.csproj|c:\\users\\accenadmin\\desktop\\hotelbookingapp\\greenviewhotel\\dataaccess\\hoteldbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A38EC94A-7339-46B5-993F-B8E00A32D9ED}|DataAccess\\DataAccess.csproj|solutionrelative:dataaccess\\hoteldbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A38EC94A-7339-46B5-993F-B8E00A32D9ED}|DataAccess\\DataAccess.csproj|c:\\users\\accenadmin\\desktop\\hotelbookingapp\\greenviewhotel\\dataaccess\\model\\revervation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A38EC94A-7339-46B5-993F-B8E00A32D9ED}|DataAccess\\DataAccess.csproj|solutionrelative:dataaccess\\model\\revervation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDE4D6A8-C8D9-4312-9CD0-FBC90C7938E2}|MVC\\MVC.csproj|c:\\users\\accenadmin\\desktop\\hotelbookingapp\\greenviewhotel\\mvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CDE4D6A8-C8D9-4312-9CD0-FBC90C7938E2}|MVC\\MVC.csproj|solutionrelative:mvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Accenadmin\\Desktop\\dcs.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Accenadmin\\Desktop\\HotelBookingApp\\GreenViewHotel\\DataAccess\\Migrations\\20260820020108_IntialMigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DataAccess\\Migrations\\20260820020108_IntialMigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\HotelBookingApp\\GreenViewHotel\\MVC\\Views\\Reservation\\Create.cshtml",
+              "RelativeDocumentMoniker": "MVC\\Views\\Reservation\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\HotelBookingApp\\GreenViewHotel\\MVC\\Views\\Reservation\\Create.cshtml",
+              "RelativeToolTip": "MVC\\Views\\Reservation\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-20T09:50:24.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ReservationController.cs",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\HotelBookingApp\\GreenViewHotel\\MVC\\Controllers\\ReservationController.cs",
+              "RelativeDocumentMoniker": "MVC\\Controllers\\ReservationController.cs",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\HotelBookingApp\\GreenViewHotel\\MVC\\Controllers\\ReservationController.cs",
+              "RelativeToolTip": "MVC\\Controllers\\ReservationController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwCUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T09:27:52.44Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RoomController.cs",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\HotelBookingApp\\GreenViewHotel\\MVC\\Controllers\\RoomController.cs",
+              "RelativeDocumentMoniker": "MVC\\Controllers\\RoomController.cs",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\HotelBookingApp\\GreenViewHotel\\MVC\\Controllers\\RoomController.cs",
+              "RelativeToolTip": "MVC\\Controllers\\RoomController.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAEgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T03:07:01.79Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Room.cs",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\HotelBookingApp\\GreenViewHotel\\MVC\\Models\\Room.cs",
+              "RelativeDocumentMoniker": "MVC\\Models\\Room.cs",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\HotelBookingApp\\GreenViewHotel\\MVC\\Models\\Room.cs",
+              "RelativeToolTip": "MVC\\Models\\Room.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T02:04:20.497Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Reservation.cs",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\HotelBookingApp\\GreenViewHotel\\MVC\\Models\\Reservation.cs",
+              "RelativeDocumentMoniker": "MVC\\Models\\Reservation.cs",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\HotelBookingApp\\GreenViewHotel\\MVC\\Models\\Reservation.cs",
+              "RelativeToolTip": "MVC\\Models\\Reservation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T02:09:51.715Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IHotelRepo.cs",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\HotelBookingApp\\GreenViewHotel\\DataAccess\\Repository\\IHotelRepo.cs",
+              "RelativeDocumentMoniker": "DataAccess\\Repository\\IHotelRepo.cs",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\HotelBookingApp\\GreenViewHotel\\DataAccess\\Repository\\IHotelRepo.cs",
+              "RelativeToolTip": "DataAccess\\Repository\\IHotelRepo.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABEAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T02:10:55.002Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HotelRepo.cs",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\HotelBookingApp\\GreenViewHotel\\DataAccess\\Repository\\HotelRepo.cs",
+              "RelativeDocumentMoniker": "DataAccess\\Repository\\HotelRepo.cs",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\HotelBookingApp\\GreenViewHotel\\DataAccess\\Repository\\HotelRepo.cs",
+              "RelativeToolTip": "DataAccess\\Repository\\HotelRepo.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAgwD4AAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T02:13:49.7Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\HotelBookingApp\\GreenViewHotel\\MVC\\Views\\Reservation\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVC\\Views\\Reservation\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\HotelBookingApp\\GreenViewHotel\\MVC\\Views\\Reservation\\Index.cshtml",
+              "RelativeToolTip": "MVC\\Views\\Reservation\\Index.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-20T09:39:00.087Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\HotelBookingApp\\GreenViewHotel\\MVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "MVC\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\HotelBookingApp\\GreenViewHotel\\MVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "MVC\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAB0AAAB0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-20T09:35:23.008Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\HotelBookingApp\\GreenViewHotel\\MVC\\Views\\Room\\Create.cshtml",
+              "RelativeDocumentMoniker": "MVC\\Views\\Room\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\HotelBookingApp\\GreenViewHotel\\MVC\\Views\\Room\\Create.cshtml",
+              "RelativeToolTip": "MVC\\Views\\Room\\Create.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-20T09:18:52.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\HotelBookingApp\\GreenViewHotel\\MVC\\Views\\Room\\Details.cshtml",
+              "RelativeDocumentMoniker": "MVC\\Views\\Room\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\HotelBookingApp\\GreenViewHotel\\MVC\\Views\\Room\\Details.cshtml",
+              "RelativeToolTip": "MVC\\Views\\Room\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-20T09:26:50.17Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\HotelBookingApp\\GreenViewHotel\\MVC\\Views\\Room\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVC\\Views\\Room\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\HotelBookingApp\\GreenViewHotel\\MVC\\Views\\Room\\Index.cshtml",
+              "RelativeToolTip": "MVC\\Views\\Room\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-20T09:15:09.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\HotelBookingApp\\GreenViewHotel\\MVC\\Program.cs",
+              "RelativeDocumentMoniker": "MVC\\Program.cs",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\HotelBookingApp\\GreenViewHotel\\MVC\\Program.cs",
+              "RelativeToolTip": "MVC\\Program.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAqwCoAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T02:59:04.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\HotelBookingApp\\GreenViewHotel\\MVC\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "MVC\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\HotelBookingApp\\GreenViewHotel\\MVC\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "MVC\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-20T02:57:38.382Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\HotelBookingApp\\GreenViewHotel\\MVC\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "MVC\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\HotelBookingApp\\GreenViewHotel\\MVC\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "MVC\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAIwBMAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T02:32:53.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Room.cs",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\HotelBookingApp\\GreenViewHotel\\DataAccess\\Model\\Room.cs",
+              "RelativeDocumentMoniker": "DataAccess\\Model\\Room.cs",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\HotelBookingApp\\GreenViewHotel\\DataAccess\\Model\\Room.cs",
+              "RelativeToolTip": "DataAccess\\Model\\Room.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T01:34:21.194Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\HotelBookingApp\\GreenViewHotel\\MVC\\Models\\User.cs",
+              "RelativeDocumentMoniker": "MVC\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\HotelBookingApp\\GreenViewHotel\\MVC\\Models\\User.cs",
+              "RelativeToolTip": "MVC\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T02:08:29.398Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "HotelDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\HotelBookingApp\\GreenViewHotel\\DataAccess\\HotelDbContext.cs",
+              "RelativeDocumentMoniker": "DataAccess\\HotelDbContext.cs",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\HotelBookingApp\\GreenViewHotel\\DataAccess\\HotelDbContext.cs",
+              "RelativeToolTip": "DataAccess\\HotelDbContext.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAIwBwAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T01:44:14.295Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\HotelBookingApp\\GreenViewHotel\\DataAccess\\Model\\User.cs",
+              "RelativeDocumentMoniker": "DataAccess\\Model\\User.cs",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\HotelBookingApp\\GreenViewHotel\\DataAccess\\Model\\User.cs",
+              "RelativeToolTip": "DataAccess\\Model\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T01:57:53.788Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\HotelBookingApp\\GreenViewHotel\\MVC\\appsettings.json",
+              "RelativeDocumentMoniker": "MVC\\appsettings.json",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\HotelBookingApp\\GreenViewHotel\\MVC\\appsettings.json",
+              "RelativeToolTip": "MVC\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-08-20T02:02:52.479Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "dcs.txt",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\dcs.txt",
+              "RelativeDocumentMoniker": "..\\..\\dcs.txt",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\dcs.txt",
+              "RelativeToolTip": "..\\..\\dcs.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-08-20T02:03:30.583Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "20260820020108_IntialMigration.cs",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\HotelBookingApp\\GreenViewHotel\\DataAccess\\Migrations\\20260820020108_IntialMigration.cs",
+              "RelativeDocumentMoniker": "DataAccess\\Migrations\\20260820020108_IntialMigration.cs",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\HotelBookingApp\\GreenViewHotel\\DataAccess\\Migrations\\20260820020108_IntialMigration.cs",
+              "RelativeToolTip": "DataAccess\\Migrations\\20260820020108_IntialMigration.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T02:01:08.349Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Revervation.cs",
+              "DocumentMoniker": "C:\\Users\\Accenadmin\\Desktop\\HotelBookingApp\\GreenViewHotel\\DataAccess\\Model\\Revervation.cs",
+              "RelativeDocumentMoniker": "DataAccess\\Model\\Revervation.cs",
+              "ToolTip": "C:\\Users\\Accenadmin\\Desktop\\HotelBookingApp\\GreenViewHotel\\DataAccess\\Model\\Revervation.cs",
+              "RelativeToolTip": "DataAccess\\Model\\Revervation.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAUwBYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T01:36:48.054Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
