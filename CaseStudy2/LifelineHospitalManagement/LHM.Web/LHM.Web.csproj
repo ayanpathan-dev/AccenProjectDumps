@@ -14,9 +14,4 @@
     <PackageReference Include="Microsoft.VisualStudio.Web.CodeGeneration.Design" Version="9.0.12" />
   </ItemGroup>
 
-  <ItemGroup>
-    <ProjectReference Include="..\LHM.DataAccess\LHM.DataAccess.csproj" />
-    <ProjectReference Include="..\LHM.Service\LHM.Service.csproj" />
-  </ItemGroup>
-
 </Project>

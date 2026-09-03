@@ -21,7 +21,9 @@ namespace LHM.DataAccess
             // base.OnConfiguring(optionsBuilder);
             if (!optionsBuilder.IsConfigured)
             {
-                optionsBuilder.UseSqlServer("Data Source=AZ-LKM-DNET-002;Initial Catalog=LHM;Integrated Security=true;MultipleActiveResultSets=true;TrustServerCertificate=true;");
+                optionsBuilder.UseSqlServer(
+                    "Data Source=(localdb)\\MSSQLLocalDB;Initial Catalog=LHM;Integrated Security=True;TrustServerCertificate=False;");
+                  //  "Data Source=AZ-LKM-DNET-002;Initial Catalog=LHM;Integrated Security=true;MultipleActiveResultSets=true;TrustServerCertificate=true;");
             }
 
             

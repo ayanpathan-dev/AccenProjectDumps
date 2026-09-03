@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Accenadmin\\Desktop\\CaseStudy2\\LifelineHospitalManagement\\LHM.Service\\LHM.Service.csproj": {}
+    "C:\\Users\\ayanp\\OneDrive\\Desktop\\AccenGitPush\\CaseStudy2\\LifelineHospitalManagement\\LHM.Service\\LHM.Service.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Accenadmin\\Desktop\\CaseStudy2\\LifelineHospitalManagement\\LHM.DataAccess\\LHM.DataAccess.csproj": {
+    "C:\\Users\\ayanp\\OneDrive\\Desktop\\AccenGitPush\\CaseStudy2\\LifelineHospitalManagement\\LHM.DataAccess\\LHM.DataAccess.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Accenadmin\\Desktop\\CaseStudy2\\LifelineHospitalManagement\\LHM.DataAccess\\LHM.DataAccess.csproj",
+        "projectUniqueName": "C:\\Users\\ayanp\\OneDrive\\Desktop\\AccenGitPush\\CaseStudy2\\LifelineHospitalManagement\\LHM.DataAccess\\LHM.DataAccess.csproj",
         "projectName": "LHM.DataAccess",
-        "projectPath": "C:\\Users\\Accenadmin\\Desktop\\CaseStudy2\\LifelineHospitalManagement\\LHM.DataAccess\\LHM.DataAccess.csproj",
-        "packagesPath": "C:\\Users\\Accenadmin\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Accenadmin\\Desktop\\CaseStudy2\\LifelineHospitalManagement\\LHM.DataAccess\\obj\\",
+        "projectPath": "C:\\Users\\ayanp\\OneDrive\\Desktop\\AccenGitPush\\CaseStudy2\\LifelineHospitalManagement\\LHM.DataAccess\\LHM.DataAccess.csproj",
+        "packagesPath": "C:\\Users\\ayanp\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\ayanp\\OneDrive\\Desktop\\AccenGitPush\\CaseStudy2\\LifelineHospitalManagement\\LHM.DataAccess\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\Accenadmin\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\ayanp\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -26,7 +26,6 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -82,24 +81,24 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.317/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\Accenadmin\\Desktop\\CaseStudy2\\LifelineHospitalManagement\\LHM.Service\\LHM.Service.csproj": {
+    "C:\\Users\\ayanp\\OneDrive\\Desktop\\AccenGitPush\\CaseStudy2\\LifelineHospitalManagement\\LHM.Service\\LHM.Service.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Accenadmin\\Desktop\\CaseStudy2\\LifelineHospitalManagement\\LHM.Service\\LHM.Service.csproj",
+        "projectUniqueName": "C:\\Users\\ayanp\\OneDrive\\Desktop\\AccenGitPush\\CaseStudy2\\LifelineHospitalManagement\\LHM.Service\\LHM.Service.csproj",
         "projectName": "LHM.Service",
-        "projectPath": "C:\\Users\\Accenadmin\\Desktop\\CaseStudy2\\LifelineHospitalManagement\\LHM.Service\\LHM.Service.csproj",
-        "packagesPath": "C:\\Users\\Accenadmin\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Accenadmin\\Desktop\\CaseStudy2\\LifelineHospitalManagement\\LHM.Service\\obj\\",
+        "projectPath": "C:\\Users\\ayanp\\OneDrive\\Desktop\\AccenGitPush\\CaseStudy2\\LifelineHospitalManagement\\LHM.Service\\LHM.Service.csproj",
+        "packagesPath": "C:\\Users\\ayanp\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\ayanp\\OneDrive\\Desktop\\AccenGitPush\\CaseStudy2\\LifelineHospitalManagement\\LHM.Service\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\Accenadmin\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\ayanp\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -108,15 +107,14 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "net9.0": {
             "targetAlias": "net9.0",
             "projectReferences": {
-              "C:\\Users\\Accenadmin\\Desktop\\CaseStudy2\\LifelineHospitalManagement\\LHM.DataAccess\\LHM.DataAccess.csproj": {
-                "projectPath": "C:\\Users\\Accenadmin\\Desktop\\CaseStudy2\\LifelineHospitalManagement\\LHM.DataAccess\\LHM.DataAccess.csproj"
+              "C:\\Users\\ayanp\\OneDrive\\Desktop\\AccenGitPush\\CaseStudy2\\LifelineHospitalManagement\\LHM.DataAccess\\LHM.DataAccess.csproj": {
+                "projectPath": "C:\\Users\\ayanp\\OneDrive\\Desktop\\AccenGitPush\\CaseStudy2\\LifelineHospitalManagement\\LHM.DataAccess\\LHM.DataAccess.csproj"
               }
             }
           }
@@ -152,7 +150,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.317/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

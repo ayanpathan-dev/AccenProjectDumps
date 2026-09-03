@@ -1,0 +1,2 @@
+C:\Deepti\Accenture\LKM\ContentDevAEH\CapstoneProject\Original-Final\BlankITSRPForDevops\CapstoneSolution\Capstone.React\obj\Debug\Capstone.react.esproj.CoreCompileInputs.cache
+C:\Users\Accenadmin\Desktop\CapstoneProject\Capstone.React\obj\Debug\Capstone.react.esproj.CoreCompileInputs.cache

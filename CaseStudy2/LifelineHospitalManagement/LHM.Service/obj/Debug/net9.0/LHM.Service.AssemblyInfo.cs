@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LHM.Service")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+109e0c4e6b4e6018561aa6b5fc44f6b001653c4d")]
 [assembly: System.Reflection.AssemblyProductAttribute("LHM.Service")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LHM.Service")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
